@@ -1,16 +1,5 @@
-# Site workflow tooling and local build artifacts
-.sites-runtime/
-.sites-checkout/
-.wrangler/
-.next/
-.vinext/
-next-env.d.ts
-*.tsbuildinfo
 node_modules/
-dist/
-public/
-.env*
+.wrangler/
 .dev.vars
-__pycache__/
-*.py[cod]
+.env
 .DS_Store

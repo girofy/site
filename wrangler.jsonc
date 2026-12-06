@@ -1,0 +1,10 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "girofybr",
+  "compatibility_date": "2025-01-01",
+  "assets": {
+    "directory": "./out6",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
