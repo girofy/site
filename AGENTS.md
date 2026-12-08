@@ -20,6 +20,8 @@ Leia antes de qualquer alteração.
 
 ## Páginas de cidade
 - `data/cidades.json` + `node scripts/build-cidades.mjs` geram `out6/criacao-de-sites/<cidade>/`, o hub, as URLs do sitemap, as linhas do llms*.txt e o link no rodapé. Para criar mais cidades, adicione ao JSON e rode o script (idempotente). Publique em ondas e confira a indexação no Search Console antes da próxima.
+- `data/duvidas-novas.json` + `node scripts/build-duvidas.mjs` geram páginas de /duvidas/.
+- E-mail: contato@girofybr.com e ola@girofybr.com (Cloudflare Email Routing, encaminha para a caixa da Girofy; só recebe).
 - Cada cidade precisa de um `fato` real e verificável. Sem números, clientes ou preços inventados.
 
 ## Observação
