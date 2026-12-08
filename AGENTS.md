@@ -18,5 +18,9 @@ Leia antes de qualquer alteração.
 - Português brasileiro, frases concretas. Não alterar copy sem aprovação.
 - Não ativar campanhas, orçamentos ou conversões sem autorização específica.
 
+## Páginas de cidade
+- `data/cidades.json` + `node scripts/build-cidades.mjs` geram `out6/criacao-de-sites/<cidade>/`, o hub, as URLs do sitemap, as linhas do llms*.txt e o link no rodapé. Para criar mais cidades, adicione ao JSON e rode o script (idempotente). Publique em ondas e confira a indexação no Search Console antes da próxima.
+- Cada cidade precisa de um `fato` real e verificável. Sem números, clientes ou preços inventados.
+
 ## Observação
 - O código-fonte do gerador (`build7.mjs`, `build6.mjs`, `build/src7`, `build/seo`) não está neste repositório. Só o resultado (`out6/`) foi versionado.
