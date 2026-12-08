@@ -1,0 +1,1 @@
+{"name": "Girofy", "short_name": "Girofy", "description": "Sites, sistemas e IA para empresas do Brasil", "start_url": "/", "display": "browser", "background_color": "#F7F6F2", "theme_color": "#F7F6F2", "lang": "pt-BR", "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/logo-512.png", "sizes": "512x512", "type": "image/png"}]}
