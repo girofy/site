@@ -88,7 +88,7 @@ const EXTRA_CSS = `<style>
 
 function pagina(c) {
   const url = `${SITE}/criacao-de-sites/${c.slug}/`;
-  const title = `Criação de sites em ${c.nome}, ${c.uf} | Girofy`;
+  const title = `Criação de sites em ${c.nome} (${c.uf}): prévia antes de pagar`;
   const desc = `Criação de sites para empresas em ${c.nome} (${c.uf}). Você manda o @ do Instagram, eu monto a prévia e você só paga se aprovar. Atendimento pelo WhatsApp.`;
   const f = faq(c);
   const viz = vizinhas(c);
